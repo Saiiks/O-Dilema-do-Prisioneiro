@@ -5,13 +5,13 @@
 <h1 align="center">Jogo inspirado na teoria dos jogos</h1>
 
 <p align="center">
-  <img src="./img/dilema.png" alt="Tela Tema Claro" width="760">
+  <img src="./img/dilema.png" alt="" width="760">
 </p>
 <p align="center">
-  <img src="./img/dilema1.png" alt="Tela Tema Escuro" width="760">
+  <img src="./img/dilema1.png" alt="" width="760">
 </p>
 <p align="center">
-  <img src="./img/dilema2.png" alt="Tela Tema Escuro" width="760">
+  <img src="./img/dilema2.png" alt="" width="760">
 </p>
 
 # O Dilema do Prisioneiro
