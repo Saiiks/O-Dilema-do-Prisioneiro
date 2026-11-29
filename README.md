@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./tailwinds/assets/sistema.png" alt="Tela Tema Claro" width="760">
+  <img src="./img/dilema.png" alt="Tela Tema Claro" width="760">
 </p>
 <p align="center">
   <img src="./tailwinds/assets/sistema1.png" alt="Tela Tema Escuro" width="760">
