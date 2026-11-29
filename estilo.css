@@ -10,18 +10,18 @@ body {
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
     color: #f0f0f0;
     min-height: 100vh;
-    overflow: hidden;
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 10px;
 }
 
 /* ===== CONTAINER PRINCIPAL ===== */
 #game-container {
     position: relative;
-    width: 100vw;
-    height: 100vh;
+    width: 100%;
     max-width: 1200px;
+    min-height: 100vh;
     margin: 0 auto;
     overflow: hidden;
     box-shadow: 0 0 50px rgba(0, 0, 0, 0.7);
@@ -44,17 +44,18 @@ body {
 .dialog-container,
 .choices-container {
     position: absolute;
-    bottom: 40px;
+    bottom: 20px;
     left: 50%;
     transform: translateX(-50%);
-    width: 85%;
+    width: 90%;
     max-width: 700px;
-    min-height: 200px; /* Altura fixa para ambos */
+    min-height: auto;
     z-index: 10;
-    padding: 25px;
+    padding: 20px;
     border-radius: 8px;
     backdrop-filter: blur(5px);
-    animation: fadeIn 0.3s ease-out; /* Transição suave mas sem movimento */
+    animation: fadeIn 0.3s ease-out;
+    box-sizing: border-box;
 }
 
 /* ===== ESTILOS ESPECÍFICOS DO DIÁLOGO ===== */
@@ -333,23 +334,25 @@ body {
     .dialog-container,
     .choices-container {
         width: 95%;
-        padding: 20px;
-        min-height: 180px; /* Mantém altura consistente */
+        padding: 18px;
+        bottom: 15px;
     }
     
     .dialog-text {
         font-size: 1.1rem;
+        margin-bottom: 16px;
     }
     
     .choices-buttons {
-        gap: 20px;
+        gap: 15px;
         flex-direction: column;
         align-items: center;
     }
     
     .choice-button {
         min-width: 90%;
-        padding: 15px 25px;
+        padding: 14px 25px;
+        font-size: 1.1rem;
     }
     
     .dialog-button {
@@ -364,6 +367,128 @@ body {
     
     .choices-title {
         font-size: 1.2rem;
-        margin-bottom: 20px;
+        margin-bottom: 18px;
+    }
+    
+    .progress-dots {
+        bottom: 8px;
+        gap: 10px;
+    }
+    
+    .progress-dot {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .dialog-container,
+    .choices-container {
+        width: 98%;
+        padding: 15px;
+        bottom: 12px;
+    }
+    
+    .dialog-text {
+        font-size: 1rem;
+        line-height: 1.5;
+        margin-bottom: 14px;
+    }
+    
+    .choices-title {
+        font-size: 1.1rem;
+        margin-bottom: 16px;
+    }
+    
+    .choice-button {
+        min-width: 100%;
+        padding: 13px 20px;
+        font-size: 1.05rem;
+    }
+    
+    .dialog-button {
+        padding: 9px 20px;
+        font-size: 0.95rem;
+    }
+    
+    .border-corner {
+        width: 16px;
+        height: 16px;
+        top: -10px;
+        left: -10px;
+        right: -10px;
+        bottom: -10px;
+    }
+    
+    .progress-dots {
+        bottom: 6px;
+        gap: 8px;
+    }
+    
+    .progress-dot {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        align-items: flex-start;
+        padding-top: 20px;
+        padding-bottom: 40px;
+    }
+    
+    #game-container {
+        min-height: auto;
+    }
+    
+    .dialog-container,
+    .choices-container {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        max-width: none;
+        margin: 0 auto 20px;
+    }
+    
+    .scene-background {
+        height: auto;
+        min-height: 300px;
+        width: 100%;
+    }
+    
+    .dialog-text {
+        font-size: 0.95rem;
+    }
+    
+    .progress-dots {
+        position: static;
+        transform: none;
+        left: auto;
+        margin: 20px auto 0;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 360px) {
+    .dialog-text {
+        font-size: 0.9rem;
+    }
+    
+    .choice-button {
+        padding: 12px 18px;
+        font-size: 1rem;
+    }
+    
+    .dialog-button {
+        padding: 8px 18px;
+        font-size: 0.9rem;
+    }
+    
+    .border-corner {
+        width: 14px;
+        height: 14px;
     }
 }
